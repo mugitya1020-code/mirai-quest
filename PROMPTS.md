@@ -5,7 +5,7 @@ ChatGPT（画像生成）で作った絵を `img/` フォルダに **下の表�
 
 - 推奨サイズ：**横長 16:9（例 1792×1024）**
 - 保存形式：JPG（おすすめ・軽い）または PNG。`sunrise.jpg` があればそれを、なければ `sunrise.png` を使います
-- 現在、sunrise / school / phone / office / room の5枚は ChatGPT で作った絵に差し替え済みです（tired / future は未作成）
+- 現在、7枚すべて差し替え済みです（sunrise / school / phone / office / room は ChatGPT、tired / future は既存の絵を参考画像として渡して Gemini で作成）
 - 置き場所：`img/sunrise.png` のように `img` フォルダの中
 
 ## 共通の書き出し（各プロンプトの先頭につける）
