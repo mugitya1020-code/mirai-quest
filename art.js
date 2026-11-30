@@ -156,5 +156,6 @@ ${kid(400, 300, 1.3, '#1a1a1a', '#e76f51', false, false)}
 function artHTML(name) {
   const svg = ART[name] || ART.sunrise;
   return `<div class="art"><div class="art-svg">${svg}</div>
-  <img class="art-img" src="img/${name}.png" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"></div>`;
+  <img class="art-img" src="img/${name}.jpg" alt="" onload="this.parentNode.classList.add('has-img')"
+   onerror="if(!this.dataset.png){this.dataset.png=1;this.src='img/${name}.png'}else{this.remove()}"></div>`;
 }

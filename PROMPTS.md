@@ -4,7 +4,8 @@
 ChatGPT（画像生成）で作った絵を `img/` フォルダに **下の表のファイル名（PNG）** で置くだけで、自動的にその絵に切り替わります。
 
 - 推奨サイズ：**横長 16:9（例 1792×1024）**
-- 保存形式：PNG
+- 保存形式：JPG（おすすめ・軽い）または PNG。`sunrise.jpg` があればそれを、なければ `sunrise.png` を使います
+- 現在、sunrise / school / phone / office / room の5枚は ChatGPT で作った絵に差し替え済みです（tired / future は未作成）
 - 置き場所：`img/sunrise.png` のように `img` フォルダの中
 
 ## 共通の書き出し（各プロンプトの先頭につける）
